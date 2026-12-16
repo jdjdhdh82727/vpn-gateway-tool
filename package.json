@@ -1,0 +1,16 @@
+{
+  "name": "vpn-gateway-manager",
+  "version": "1.0.0",
+  "description": "Express VPN Gateway Manager API and dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "26.x"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
